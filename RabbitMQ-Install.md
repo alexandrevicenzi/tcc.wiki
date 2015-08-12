@@ -23,3 +23,25 @@ Run everything as sudo.
 ### Access
 
 [http://localhost:15672/](http://localhost:15672/) and login as guest/guest.
+
+## Ubuntu
+
+### Install
+
+`apt-get install rabbitmq-server`
+
+### Enable plugin
+
+`rabbitmq-plugins enable rabbitmq_management`
+
+### Start/Stop/Restart
+
+`service rabbitmq-server restart`
+
+### Enable MQTT
+
+`rabbitmq-plugins enable rabbitmq_mqtt`
+
+### Access
+
+[http://localhost:15672/](http://localhost:15672/) and login as guest/guest.
